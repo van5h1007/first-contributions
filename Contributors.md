@@ -31,6 +31,7 @@
 -[Tarun Bansla](https://github.com/Anolt)
 -[Shweta Shirsawade](https;//github.com/MsShweta)
 -[Merrill Dmonte](https://github.com/Merrill04)
+-[vansh bansal] (https://github.com/van5h1007)
 -[Ketan Sapkal](https://github.com/ketan3)
 [Akshaya Sreleka](https://github.com/AkshayaSrelekaPS) -[hari]
 - [Sazzat Hj](https://github.com/SazzatHj)
